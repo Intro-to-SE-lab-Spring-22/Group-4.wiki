@@ -1,0 +1,1 @@
+The user should be able to click to create an account and proceed to create one.
