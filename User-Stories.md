@@ -1,12 +1,12 @@
-User Story 1:
+# User Story 1:
 As user one I would like to have a platform that you can create a username and password. Priority:high
 
-Task Breakdown:
+# User Story 2:
 
 User should be able to click to create an account
 User should have the option to create a username and password for their account
 
-Task Breakdown:
+# User Story 3:
 
 Valid users should be able to use their created usernames and passwords to login and access their accounts
 If the username or password is not in the database, the user should not be allowed in
