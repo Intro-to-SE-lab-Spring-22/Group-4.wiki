@@ -20,8 +20,14 @@ User Sub stories:
 * User should only have 2 steps maximum in order to delete his/her account
 
 
-### User Story 3:
+### User Story 3: Account access
 
-Valid users should be able to use their created usernames and passwords to login and access their accounts
-If the username or password is not in the database, the user should not be allowed in
+As a user I would like login to be secure so that if the login information is not in the database it does not allow access.                                             
+Feature Type: Core                                                                                                                          
+Priority:high                                                                                                                              
+Risk:High                                                                                                                               
+
+User Sub stories:
+* User should only have 2 steps maximum in order to delete his/her account
+
 
