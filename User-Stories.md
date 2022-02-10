@@ -9,10 +9,16 @@ Risk:High
 User Sub stories:
 * User should have to option to create account just by one click from home page.
 
-### User Story 2:
+### User Story 2: Delete Account
 
-User should be able to click to create an account
-User should have the option to create a username and password for their account
+As a user I would like a feature that lets me delete an existing account and completely leaves no trace.                                             
+Feature Type:Core                                                                                                                          
+Priority:high                                                                                                                              
+Risk:High                                                                                                                               
+
+User Sub stories:
+* User should only have 2 steps maximum in order to delete his/her account
+
 
 ### User Story 3:
 
