@@ -1,8 +1,8 @@
 # Core Feature 1: Account
 ### User Story 1: Create Account
-As user one I would like to have a platform that you can create a username and password. 
+``As user one I would like to have a platform that you can create a username and password. 
 Feature Type: Core
-Priority:high
+``Priority:high
 Risk:High
 
 
