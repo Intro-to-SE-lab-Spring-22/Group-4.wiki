@@ -1,9 +1,9 @@
 # Core Feature 1: Account
 ### User Story 1: Create Account
 
--As user one I would like to have a platform that you can create a username and password. 
--Priority:high
--Risk:High
+As user one I would like to have a platform that you can create a username and password.                                                
+Priority:high                                                                                                                              
+Risk:High                                                                                                                               
 User Sub stories:
 * User should have to option to create account just by one click from home page.
 
