@@ -34,9 +34,9 @@ User Sub stories:
 ### User Story 1: Send/Accept Friend Requests
 
 As a user, I would like to be able to send and accept friend requests from people. 
-*Feature Type: Core
-*Priority: High
-*Risk: High
+* Feature Type: Core
+* Priority: High
+* Risk: High
 
 User Sub stories:
 * User should be able to accept and send friend requests at the click of a button.
@@ -44,9 +44,9 @@ User Sub stories:
 ### User Story 2: Like Posts
 
 As a user, I would like to be able to like friends' posts.
-*Feature Type: Core
-*Priority: High
-*Risk: High
+* Feature Type: Core
+* Priority: High
+* Risk: High
 
 User Sub stories:
 * User should be able to like a friend's post in one step.
@@ -54,9 +54,9 @@ User Sub stories:
 ### User Story 3: Share Posts
 
 As a user, I would like to be able to share posts for my friends to see.
-*Feature Type: Core
-*Priority: High
-*Risk: High
+* Feature Type: Core
+* Priority: High
+* Risk: High
 
 User Sub stories:
 * User should be able to select a photo or type a text and post for friends to see.
