@@ -29,8 +29,27 @@ As a user I would like login to be secure so that if the login information is no
 
 User Sub stories:
 * User should only have 2 steps maximum in order to delete his/her account
+# Core Feature 2: Account Access
+### User Story 1: Login
 
-# Core Feature 2: Interaction
+As a user, I would like to be able to login to my account.
+* Feature Type: Core
+* Priority: High
+* Risk: High
+
+User Sub stories:
+* User should be able to have access to their account by entering their username and password that is saved in the database.
+
+###User Story 2: Logout
+
+As a user, I would like to be able to logout of my account.
+* Feature Type: Core
+* Priority: High
+* Risk: High
+
+User Sub stories:
+* User should be able to logout of their account after they are done using it.
+# Core Feature 3: Interaction
 ### User Story 1: Send/Accept Friend Requests
 
 As a user, I would like to be able to send and accept friend requests from people. 
