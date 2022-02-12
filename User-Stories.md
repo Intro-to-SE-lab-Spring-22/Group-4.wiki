@@ -5,7 +5,7 @@ As user one I would like to have a platform that you can create a username and p
 * Feature Type: Core                                                                                                                          
 * Priority: High                                                                                                                              
 * Risk: High                                                                                                                               
-
+* Story Points: 8
 User Sub stories:
 * User should have to option to create account just by one click from home page.
 
@@ -15,17 +15,19 @@ As a user I would like a feature that lets me delete an existing account and com
 * Feature Type: Core                                                                                                                          
 * Priority: High                                                                                                                              
 * Risk: High                                                                                                                               
+* Story Points: 7
 
 User Sub stories:
 * User should only have 2 steps maximum in order to delete his/her account
 
 
-### User Story 3: Account access
+### User Story 3: Account Security
 
 As a user I would like login to be secure so that if the login information is not in the database it does not allow access.                                             
 * Feature Type: Core                                                                                                                          
 * Priority: High                                                                                                                              
 * Risk: High                                                                                                                               
+* Story Points: 8
 
 User Sub stories:
 * User should only have 2 steps maximum in order to delete his/her account
@@ -36,6 +38,7 @@ As a user, I would like to be able to login to my account.
 * Feature Type: Core
 * Priority: High
 * Risk: High
+* Story Points: 7
 
 User Sub stories:
 * User should be able to have access to their account by entering their username and password that is saved in the database.
@@ -46,6 +49,7 @@ As a user, I would like to be able to logout of my account.
 * Feature Type: Core
 * Priority: High
 * Risk: High
+* Story Points: 7
 
 User Sub stories:
 * User should be able to logout of their account after they are done using it.
@@ -56,6 +60,7 @@ As a user, I would like to be able to send and accept friend requests from peopl
 * Feature Type: Core
 * Priority: High
 * Risk: High
+* Story Points: 5
 
 User Sub stories:
 * User should be able to accept and send friend requests at the click of a button.
@@ -66,6 +71,7 @@ As a user, I would like to be able to like friends' posts.
 * Feature Type: Core
 * Priority: High
 * Risk: High
+* Story Points: 3
 
 User Sub stories:
 * User should be able to like a friend's post in one step.
@@ -76,6 +82,7 @@ As a user, I would like to be able to share statuses for my friends to see.
 * Feature Type: Core
 * Priority: High
 * Risk: High
+* Story Points: 5
 
 User Sub stories:
 * User should be able to share a status and post for friends to see.
@@ -86,6 +93,7 @@ As a user, I would like to be able to edit the posts that I make.
 * Feature Type: Secondary
 * Priority: Medium
 * Risk: Medium
+* Story Points: 2
 
 User Sub stories:
 * User should be able to edit the posts that they make.
@@ -96,6 +104,7 @@ As a user, I would like to be able to share the statuses that my friends post.
 * Feature Type: Secondary
 * Priority: Low
 * Risk: Low
+* Story Points: 2
 
 User Sub stories:
 * User should be able to share friends' statuses.
