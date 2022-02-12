@@ -53,13 +53,33 @@ User Sub stories:
 
 ### User Story 3: Share Posts
 
-As a user, I would like to be able to share posts for my friends to see.
+As a user, I would like to be able to share statuses for my friends to see.
 * Feature Type: Core
 * Priority: High
 * Risk: High
 
 User Sub stories:
-* User should be able to select a photo or type a text and post for friends to see.
+* User should be able to share a status and post for friends to see.
+
+### User Story 4: Edit Posts
+
+As a user, I would like to be able to edit the posts that I make.
+* Feature Type: Secondary
+* Priority: Medium
+* Risk: Medium
+
+User Sub stories:
+* User should be able to edit the posts that they make.
+
+### User Story 5: Share Friends' Posts
+
+As a user, I would like to be able to share the statuses that my friends post.
+* Feature Type: Secondary
+* Priority: Low
+* Risk: Low
+
+User Sub stories:
+* User should be able to share friends' statuses.
 
 
 
