@@ -6,6 +6,7 @@ As user one I would like to have a platform that you can create a username and p
 * Priority: High                                                                                                                              
 * Risk: High                                                                                                                               
 * Story Points: 8
+
 User Sub stories:
 * User should have to option to create account just by one click from home page.
 
