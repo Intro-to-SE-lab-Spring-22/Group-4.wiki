@@ -34,16 +34,16 @@ User Sub stories:
 ### User Story 1: Send/Accept Friend Requests
 
 As a user, I would like to be able to send and accept friend requests from people. 
-Feature Type:Core
-Priority:High
-Risk:High
+Feature Type: Core
+Priority: High
+Risk: High
 
 User Sub stories:
-* User should be able to accept and send friend requests at the click of a button
+* User should be able to accept and send friend requests at the click of a button.
 
 ### User Story 2: Like Posts
 
-As a user, I would like to be able to like friends' posts
+As a user, I would like to be able to like friends' posts.
 Feature Type: Core
 Priority: High
 Risk: High
