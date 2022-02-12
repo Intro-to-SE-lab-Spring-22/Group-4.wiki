@@ -1,4 +1,4 @@
-# Core Feature 1: Account
+# Core Feature 1: Account Setup
 ### User Story 1: Create Account
 
 As user one I would like to have a platform that you can create a username and password.                                                
