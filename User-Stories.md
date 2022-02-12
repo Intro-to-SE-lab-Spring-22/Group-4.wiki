@@ -44,7 +44,7 @@ As a user, I would like to be able to login to my account.
 User Sub stories:
 * User should be able to have access to their account by entering their username and password that is saved in the database.
 
-###User Story 2: Logout
+### User Story 2: Logout
 
 As a user, I would like to be able to logout of my account.
 * Feature Type: Core
