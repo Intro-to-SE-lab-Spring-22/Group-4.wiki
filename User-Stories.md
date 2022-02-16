@@ -26,6 +26,11 @@ As a user I would like a feature that lets me delete an existing account and com
 User Sub stories:
 * User should only have 2 steps maximum in order to delete his/her account
 
+Task Breakdown:
+* Make a delete account tab accessible from account settings
+* Must confirm twice to delete account
+* Account data will stay in database for set period before being erased
+
 
 ### User Story 3: Account Security
 
@@ -38,6 +43,7 @@ As a user I would like login to be secure so that if the login information is no
 User Sub stories:
 * User should only have 2 steps maximum in order to delete his/her account
 # Core Feature 2: Account Access
+
 ### User Story 1: Login
 
 As a user, I would like to be able to login to my account.
