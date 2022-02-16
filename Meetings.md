@@ -2,3 +2,5 @@
 The group met from 3:45 to 5:00. During this time, we discussed what we wanted from this project. We also updated the readme.md and began working on the SRS document. We also created a couple of stories that need to get started on before our next meeting. 
 # Feb 10th, 2022
 They group met from 3:00 to 6:30. During this, we went over the SRS doc and continued completing it. We also updated user stories in GitHub.
+# Feb 16th, 2022
+The group met from 4pm
