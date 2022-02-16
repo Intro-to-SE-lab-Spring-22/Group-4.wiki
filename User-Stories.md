@@ -12,6 +12,8 @@ User Sub stories:
 
 Task Breakdown:
 * Make login page
+* Check email and password against database
+* Store new information in database
 
 ### User Story 2: Delete Account
 
