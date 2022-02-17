@@ -41,7 +41,8 @@ As a user I would like login to be secure so that if the login information is no
 * Story Points: 8
 
 User Sub stories:
-* User should only have 2 steps maximum in order to delete his/her account
+* After several unsuccessful attempts the account locks for a set period amount of time
+
 # Core Feature 2: Account Access
 
 ### User Story 1: Login
