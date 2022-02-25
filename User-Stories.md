@@ -60,6 +60,10 @@ As a user, I would like to be able to login to my account.
 User Sub stories:
 * User should be able to have access to their account by entering their username and password that is saved in the database.
 
+Task Breakdown:
+* Make login page
+* Have information check with database
+
 ### User Story 2: Logout
 
 As a user, I would like to be able to logout of my account.
@@ -71,6 +75,11 @@ As a user, I would like to be able to logout of my account.
 User Sub stories:
 * User should be able to logout of their account after they are done using it.
 # Core Feature 3: Interaction
+
+Task Breakdown:
+* Have logout option
+* Take user to the main page
+
 ### User Story 1: Send/Accept Friend Requests
 
 As a user, I would like to be able to send and accept friend requests from people. 
@@ -81,6 +90,10 @@ As a user, I would like to be able to send and accept friend requests from peopl
 
 User Sub stories:
 * User should be able to accept and send friend requests at the click of a button.
+
+Task Breakdown:
+* Notify user when friend request is received
+* Have option to accept and decline
 
 ### User Story 2: Like Posts
 
@@ -93,6 +106,9 @@ As a user, I would like to be able to like friends' posts.
 User Sub stories:
 * User should be able to like a friend's post in one step.
 
+Task Breakdown:
+* Have an option to like post and update the database
+
 ### User Story 3: Share Posts
 
 As a user, I would like to be able to share statuses for my friends to see.
@@ -103,6 +119,10 @@ As a user, I would like to be able to share statuses for my friends to see.
 
 User Sub stories:
 * User should be able to share a status and post for friends to see.
+
+Task Breakdown:
+* Add this to the database
+* Allow it to be seen on the feed
 
 ### User Story 4: Edit Posts
 
@@ -115,6 +135,10 @@ As a user, I would like to be able to edit the posts that I make.
 User Sub stories:
 * User should be able to edit the posts that they make.
 
+Task Breakdown:
+* Make option to edit post if desired
+* Update the information to the database
+
 ### User Story 5: Share Friends' Posts
 
 As a user, I would like to be able to share the statuses that my friends post.
@@ -125,6 +149,10 @@ As a user, I would like to be able to share the statuses that my friends post.
 
 User Sub stories:
 * User should be able to share friends' statuses.
+
+Task Breakdown:
+* Have option to share another post by a different user
+* Update the database with the new post posted on the users feed
 
 
 
