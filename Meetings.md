@@ -4,3 +4,5 @@ The group met from 3:45 to 5:00. During this time, we discussed what we wanted f
 They group met from 3:00 to 6:30. During this, we went over the SRS doc and continued completing it. We also updated user stories in GitHub.
 # Feb 16th, 2022
 The group met from 4pm to 5pm. We began work on sequence diagrams and discussed project requirements. Rough drafts of Create Account, Login, Logout, Delete Account, Make Post, and Edit Post sequence diagrams were created during this time.
+# Feb 25th, 2022
+The group met from 4pm
