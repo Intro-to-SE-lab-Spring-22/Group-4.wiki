@@ -6,3 +6,5 @@ They group met from 3:00 to 6:30. During this, we went over the SRS doc and cont
 The group met from 4pm to 5pm. We began work on sequence diagrams and discussed project requirements. Rough drafts of Create Account, Login, Logout, Delete Account, Make Post, and Edit Post sequence diagrams were created during this time.
 # Feb 25th, 2022
 The group met from 4pm to 5pm. We finished the sequence diagrams and class diagram. Finished task breakdowns in user stories. Discussed languages to implement in the next core features.
+# Mar 5th, 2022
+The group met from 2pm and worked with implementing Jango in the website.
