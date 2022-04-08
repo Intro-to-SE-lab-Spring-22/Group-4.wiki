@@ -98,8 +98,8 @@ Task Breakdown:
 ### User Story 2: Like Posts
 
 As a user, I would like to be able to like friends' posts.
-* Feature Type: Core
-* Priority: High
+* Feature Type: Secondary
+* Priority: Low
 * Risk: High
 * Story Points: 3
 
@@ -128,7 +128,7 @@ Task Breakdown:
 
 As a user, I would like to be able to edit the posts that I make.
 * Feature Type: Secondary
-* Priority: Medium
+* Priority: Low
 * Risk: Medium
 * Story Points: 2
 
