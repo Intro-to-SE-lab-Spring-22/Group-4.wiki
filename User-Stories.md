@@ -36,6 +36,10 @@ User Sub stories:
 Task Breakdown:
 * Implement an effective Authentication Authorization Accounting method
 
+Acceptance Testing
+* Enter a username and password combination that should not be in the database
+* The website successfully restricts access to random username and password combinations that are not in the database
+
 
 # Core Feature 2: Account Access
 
