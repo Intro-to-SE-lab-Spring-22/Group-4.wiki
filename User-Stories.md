@@ -112,8 +112,8 @@ Task Breakdown:
 ### User Story 3: Share Posts
 
 As a user, I would like to be able to share statuses for my friends to see.
-* Feature Type: Core
-* Priority: High
+* Feature Type: Secondary
+* Priority: Low
 * Risk: High
 * Story Points: 5
 
@@ -139,20 +139,6 @@ Task Breakdown:
 * Make option to edit post if desired
 * Update the information to the database
 
-### User Story 5: Share Friends' Posts
-
-As a user, I would like to be able to share the statuses that my friends post.
-* Feature Type: Secondary
-* Priority: Low
-* Risk: Low
-* Story Points: 2
-
-User Sub stories:
-* User should be able to share friends' statuses.
-
-Task Breakdown:
-* Have option to share another post by a different user
-* Update the database with the new post posted on the users feed
 
 
 
