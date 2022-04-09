@@ -15,6 +15,11 @@ Task Breakdown:
 * Check email and password against database
 * Store new information in database
 
+Acceptance Testing:
+*Enter a username
+*Enter a first and last name
+*Enter a password
+*An account is successfully created and can log in, however the site crashes and must be refreshed
 
 
 ### User Story 2: Account Security
