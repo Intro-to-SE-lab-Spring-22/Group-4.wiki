@@ -58,6 +58,11 @@ Task Breakdown:
 * Make login page
 * Have information check with database
 
+Acceptance Testing
+* Enter a username that should be in the database
+* Enter the correct password for the username
+* The website successfully lets a valid username and password access the website 
+
 ### User Story 2: Logout
 
 As a user, I would like to be able to logout of my account.
