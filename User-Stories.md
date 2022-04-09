@@ -84,20 +84,28 @@ Acceptance Testing:
 * Click the logout button
 * The website successfully sends the user back to the homepage with the sign up and login options
 
-### User Story 1: Send/Accept Friend Requests
+### User Story 1: Follow/Unfollow 
 
-As a user, I would like to be able to send and accept friend requests from people. 
+As a user, I would like to be able to follow and unfollow other accounts. 
 * Feature Type: Core
 * Priority: High
 * Risk: High
 * Story Points: 5
 
 User Sub stories:
-* User should be able to accept and send friend requests at the click of a button.
+* User should be able to follow or unfollow another account at the click of a button.
 
 Task Breakdown:
-* Notify user when friend request is received
-* Have option to accept and decline
+* Have option to follow/unfollow another account
+* The new follower should show up on the account's list of followers or disappear if another account unfollows 
+
+Acceptance Testing:
+* Login with a valid username and password
+* Go to the account of another page
+* Click the follow button
+* The follow feature is successful. The account shows up in the other account's follower list
+* Click the unfollow button
+* The unfollow feature is successful. The account disappears from the other account's follower list
 
 
 ### User Story 2: Make Posts
@@ -115,6 +123,11 @@ Task Breakdown:
 * Make post that appears on people's timelines if they are friends
 * Update the information to the database
 
+Acceptance Testing:
+* Login with a valid username and password
+* Click the post option
+* Type a message into the text box and click post
+* The test is successful as the post shows up on the timeline along with the posts of other users
 
 
 
