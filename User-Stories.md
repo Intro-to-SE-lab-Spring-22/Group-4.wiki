@@ -36,7 +36,7 @@ User Sub stories:
 Task Breakdown:
 * Implement an effective Authentication Authorization Accounting method
 
-Acceptance Testing
+Acceptance Testing:
 * Enter a username and password combination that should not be in the database
 * The website successfully restricts access to random username and password combinations that are not in the database
 
@@ -58,7 +58,7 @@ Task Breakdown:
 * Make login page
 * Have information check with database
 
-Acceptance Testing
+Acceptance Testing:
 * Enter a username that should be in the database
 * Enter the correct password for the username
 * The website successfully lets a valid username and password access the website 
@@ -78,6 +78,11 @@ User Sub stories:
 Task Breakdown:
 * Have logout option
 * Take user to the main page
+
+Acceptance Testing:
+* Login using a valid username and password
+* Click the logout button
+* The website successfully sends the user back to the homepage with the sign up and login options
 
 ### User Story 1: Send/Accept Friend Requests
 
