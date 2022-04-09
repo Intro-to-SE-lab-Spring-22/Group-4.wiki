@@ -15,24 +15,9 @@ Task Breakdown:
 * Check email and password against database
 * Store new information in database
 
-### User Story 2: Delete Account
-
-As a user I would like a feature that lets me delete an existing account and completely leaves no trace.                                             
-* Feature Type: Core                                                                                                                          
-* Priority: High                                                                                                                              
-* Risk: High                                                                                                                               
-* Story Points: 7
-
-User Sub stories:
-* User should only have 2 steps maximum in order to delete his/her account
-
-Task Breakdown:
-* Make a delete account tab accessible from account settings
-* Must confirm twice to delete account
-* Account data will stay in database for set period before being erased
 
 
-### User Story 3: Account Security
+### User Story 2: Account Security
 
 As a user I would like login to be secure so that if the login information is not in the database it does not allow access.                                             
 * Feature Type: Core                                                                                                                          
@@ -95,48 +80,20 @@ Task Breakdown:
 * Notify user when friend request is received
 * Have option to accept and decline
 
-### User Story 2: Like Posts
 
-As a user, I would like to be able to like friends' posts.
-* Feature Type: Secondary
-* Priority: Low
-* Risk: High
-* Story Points: 3
+### User Story 2: Make Posts
 
-User Sub stories:
-* User should be able to like a friend's post in one step.
-
-Task Breakdown:
-* Have an option to like post and update the database
-
-### User Story 3: Share Posts
-
-As a user, I would like to be able to share statuses for my friends to see.
-* Feature Type: Secondary
-* Priority: Low
-* Risk: High
-* Story Points: 5
-
-User Sub stories:
-* User should be able to share a status and post for friends to see.
-
-Task Breakdown:
-* Add this to the database
-* Allow it to be seen on the feed
-
-### User Story 4: Edit Posts
-
-As a user, I would like to be able to edit the posts that I make.
-* Feature Type: Secondary
-* Priority: Low
+As a user, I would like to be able to make posts for my friends to see.
+* Feature Type: Core
+* Priority: High
 * Risk: Medium
 * Story Points: 2
 
 User Sub stories:
-* User should be able to edit the posts that they make.
+* User should be able to make posts for everyone on friends list to see.
 
 Task Breakdown:
-* Make option to edit post if desired
+* Make post that appears on people's timelines if they are friends
 * Update the information to the database
 
 
