@@ -144,7 +144,7 @@ Task Breakdown:
 * Have option to like a post
 * Make sure information is updated across all accounts
 
-### User Story 3: Comment
+### User Story 4: Comment
 
 As a user, I would like to be able to comment on posts.
 * Feature Type: Secondary
