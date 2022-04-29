@@ -121,13 +121,46 @@ User Sub stories:
 
 Task Breakdown:
 * Make post that appears on people's timelines if they are friends
-* Update the information to the database
+* Update the information in the database
 
 Acceptance Testing:
 * Login with a valid username and password
 * Click the post option
 * Type a message into the text box and click post
 * The test is successful as the post shows up on the timeline along with the posts of other users
+
+### User Story 3: Like
+
+As a user, I would like to be able to like posts.
+* Feature Type: Secondary
+* Priority: Low
+* Risk: Low
+* Story Points: 2
+
+User Sub stories:
+* User should be able to click a like button on a post and see the like counter go up.
+
+Task Breakdown:
+* Have option to like a post
+* Make sure information is updated across all accounts
+
+### User Story 3: Comment
+
+As a user, I would like to be able to comment on posts.
+* Feature Type: Secondary
+* Priority: Low
+* Risk: Low
+* Story Points: 2
+
+User Sub stories:
+* User should be able to type a comment on a post.
+
+Task Breakdown:
+* Have textbox for user to type a comment.
+* Make sure information is updated across all accounts
+
+
+
 
 
 
