@@ -130,6 +130,9 @@ Acceptance Testing:
 * The test is successful as the post shows up on the timeline along with the posts of other users
 
 ### User Story 3: Like !!!REMOVED!!!
+Why was this feature removed?
+* The team ran out of time to impliment this feature correctly. There was a half-working solution that we kept putting on the back burner and ultimately ran out of time.
+* Below is what the feature was planned to do.
 
 As a user, I would like to be able to like posts.
 * Feature Type: Secondary
@@ -145,6 +148,10 @@ Task Breakdown:
 * Make sure information is updated across all accounts
 
 ### User Story 4: Comment !!!REMOVED!!!
+
+Why was this feature removed?
+* The team ran out of time to impliment this feature correctly. There was a half-working solution that we kept putting on the back burner and ultimately ran out of time.
+* Below is what the feature was planned to do.
 
 As a user, I would like to be able to comment on posts.
 * Feature Type: Secondary
