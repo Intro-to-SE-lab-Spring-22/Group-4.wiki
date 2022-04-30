@@ -31,7 +31,7 @@ As a user I would like login to be secure so that if the login information is no
 * Story Points: 8
 
 User Sub stories:
-* After several unsuccessful attempts the account locks for a set period amount of time
+* The website should not allow access with an incorrect username or password
 
 Task Breakdown:
 * Implement an effective Authentication Authorization Accounting method
