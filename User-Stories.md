@@ -129,7 +129,7 @@ Acceptance Testing:
 * Type a message into the text box and click post
 * The test is successful as the post shows up on the timeline along with the posts of other users
 
-### User Story 3: Like <<<REMOVED>>>
+### User Story 3: Like !!!REMOVED!!!
 
 As a user, I would like to be able to like posts.
 * Feature Type: Secondary
@@ -144,7 +144,7 @@ Task Breakdown:
 * Have option to like a post
 * Make sure information is updated across all accounts
 
-### User Story 4: Comment <<<REMOVED>>>
+### User Story 4: Comment !!!REMOVED!!!
 
 As a user, I would like to be able to comment on posts.
 * Feature Type: Secondary
