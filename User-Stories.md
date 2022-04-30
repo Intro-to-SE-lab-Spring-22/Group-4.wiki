@@ -114,7 +114,7 @@ As a user, I would like to be able to make posts for my friends to see.
 * Feature Type: Core
 * Priority: High
 * Risk: Medium
-* Story Points: 2
+* Story Points: 5
 
 User Sub stories:
 * User should be able to make posts for everyone on friends list to see.
